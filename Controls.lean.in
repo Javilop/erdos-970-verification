@@ -1,0 +1,30 @@
+import Target970
+
+open Filter Asymptotics
+namespace Erdos970
+
+example (k m : ℕ) (h : IsJacobsthalBound k m) :
+    ∀ n : ℕ, 0 < n → n.primeFactors.card ≤ k →
+      ∀ a : ℤ, ∃ i : ℕ, i ≤ m ∧ (a + i).natAbs.Coprime n :=
+  h -- reject
+
+example (k m : ℕ) (h : IsJacobsthalBound k m) :
+    ∀ n : ℕ, 0 < n → n.primeFactors.card < k →
+      ∀ a : ℤ, ∃ i : ℕ, i < m ∧ (a + i).natAbs.Coprime n :=
+  h -- reject
+
+example (h : Quadratic) :
+    ∃ C > (0 : ℝ), ∀ k : ℕ, (jacobsthalFunction k : ℝ) ≤ C * k ^ 2 :=
+  h -- reject
+
+example (h : IteratedLog) :
+    ∃ C > (0 : ℝ), ∀ k : ℕ, 0 < k →
+      (jacobsthalFunction k : ℝ) ≤ C * k ^ 2 / (Real.log (Real.log (2 * k))) ^ 2 :=
+  h -- reject
+
+example (h : LogarithmicGain) :
+    (fun k : ℕ ↦ (jacobsthalFunction k : ℝ)) =O[atTop]
+      (fun k : ℕ ↦ (k : ℝ) ^ 2 / (Real.log k) ^ (1 / 7 : ℝ)) :=
+  h -- reject
+
+end Erdos970

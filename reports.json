@@ -1,0 +1,39 @@
+{
+  "Bridge970": [
+    "Erdos970.Bridge.predicate_oai",
+    "Erdos970.Bridge.predicate_gain",
+    "Erdos970.Bridge.height_gain",
+    "Erdos970.Bridge.finite",
+    "Erdos970.Bridge.attained",
+    "Erdos970.Bridge.bound_iff",
+    "Erdos970.Bridge.positive",
+    "Erdos970.Bridge.at_zero",
+    "Erdos970.Bridge.cannot_include_zero",
+    "Erdos970.Bridge.monotone",
+    "Erdos970.Bridge.covered_iff",
+    "Erdos970.Bridge.run_iff",
+    "Erdos970.Bridge.longest",
+    "Erdos970.Bridge.height_eq_max",
+    "Erdos970.Bridge.height_eq_run_max",
+    "Erdos970.Bridge.factorial_card",
+    "Erdos970.Bridge.lower",
+    "Erdos970.Bridge.at_one",
+    "Erdos970.Bridge.witness_iff",
+    "Erdos970.Bridge.quadratic_iff",
+    "Erdos970.Bridge.iterated_iff",
+    "Erdos970.Bridge.offsets_of_gain",
+    "Erdos970.Bridge.shifted_gain"
+  ],
+  "Review970": [
+    "OAI.Erdos970.Erdos970Final.erdos_970_quadratic",
+    "OAI.Erdos970.Erdos970Final.erdos_970_iterated_log",
+    "LogGain.GeneralK.signed_jacobsthal_log_1_8",
+    "LogGain.strictly_improves_jacobsthal_bound",
+    "Erdos970.erdos_970",
+    "Erdos970.erdos_970.variants.iterated_log",
+    "Erdos970.erdos_970.variants.logarithmic_gain",
+    "Erdos970.gain_offsets",
+    "Erdos970.strict_gain",
+    "Erdos970.strict_catalogue_gain"
+  ]
+}

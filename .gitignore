@@ -1,0 +1,7 @@
+.work/
+__pycache__/
+*.olean*
+*.ilean
+*.ir
+.DS_Store
+Target970.lean
